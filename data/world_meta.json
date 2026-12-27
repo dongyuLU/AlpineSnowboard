@@ -1,0 +1,21 @@
+{
+  "heightmap": {
+    "width": 1025,
+    "height": 1025,
+    "half": 2048.0,
+    "step": 4.0,
+    "alt_offset": 0.0,
+    "dtype": "float32",
+    "byte_order": "little"
+  },
+  "far": {
+    "width": 257,
+    "half": 8192.0,
+    "step": 64.0,
+    "dtype": "float32"
+  },
+  "trails": 12,
+  "lifts": 3,
+  "trees": 16500,
+  "rocks": 419
+}

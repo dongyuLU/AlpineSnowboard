@@ -1,0 +1,15 @@
+# Godot local import cache
+/.godot/
+
+# Local Godot editor / export-template binaries (download Godot 4.5.2 separately)
+/_tools/
+
+# Local exports, release archives and packaging staging
+/build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~

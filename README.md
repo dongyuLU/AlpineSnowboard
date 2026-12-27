@@ -11,20 +11,20 @@
 
 | 交付物 | 位置 |
 |---|---|
-| Windows 64 位独立可执行程序（单文件内嵌 PCK，144 MB，SHA-256 `3B8362818A801B2D8137D9A0333D6D268053AA2185D604EB91D58EB7A77B2EB5`） | [`build/windows/AlpineSnowboard.exe`](build/windows/AlpineSnowboard.exe) |
-| 便携压缩包（exe + 启动脚本 + 使用说明 + README + 简明地图 + 5 张展示图，约 83 MB） | [`build/AlpineSnowboard-win64.zip`](build/AlpineSnowboard-win64.zip) |
-| 完整工程源码与资源压缩包（不含 `_tools` 编辑器二进制与 build，约 99 MB） | [`build/AlpineSnowboard-source.zip`](build/AlpineSnowboard-source.zip) |
+| Windows 64 位独立可执行程序（单文件内嵌 PCK，144 MB，SHA-256 `3B8362818A801B2D8137D9A0333D6D268053AA2185D604EB91D58EB7A77B2EB5`） | [GitHub Releases · AlpineSnowboard.exe](https://github.com/dongyuLU/AlpineSnowboard/releases/download/v1.0.0/AlpineSnowboard.exe) |
+| 便携压缩包（exe + 启动脚本 + 使用说明 + README + 简明地图 + 5 张展示图，约 83 MB） | [GitHub Releases · AlpineSnowboard-win64.zip](https://github.com/dongyuLU/AlpineSnowboard/releases/download/v1.0.0/AlpineSnowboard-win64.zip) |
+| 完整工程源码与资源压缩包（不含 `_tools` 编辑器二进制与 build，约 99 MB） | [GitHub Releases · AlpineSnowboard-source.zip](https://github.com/dongyuLU/AlpineSnowboard/releases/download/v1.0.0/AlpineSnowboard-source.zip) |
 | 可编辑工程、源码、资源与测试 | 本目录（`src/`、`assets/`、`data/`、`tools/`、`tests/`、`docs/`；用 Godot 4.5.2 打开） |
 
 **GitHub 仓库**：<https://github.com/dongyuLU/AlpineSnowboard>  
 **Windows 可执行程序与便携包**：<https://github.com/dongyuLU/AlpineSnowboard/releases>  
-（Git 仓库只跟踪源码、资源、文档与截图；约 144 MB 的 exe 与便携 zip 通过 GitHub Releases 分发，不占用仓库体积。）
+（Git 仓库只跟踪源码、资源、文档与截图；约 144 MB 的 exe、便携包与源码压缩包通过 GitHub Releases 分发，不占用仓库体积。若你拿到的是本地完整工程目录，`build/` 中也有同样的文件可直接使用。）
 
 ---
 
 ## 一、立即运行
 
-1. 打开 [`build/windows/`](build/windows/)。
+1. 在 GitHub 上从 [Releases](https://github.com/dongyuLU/AlpineSnowboard/releases/tag/v1.0.0) 下载 `AlpineSnowboard-win64.zip` 并解压；如果是本地完整工程，打开 `build/windows/` 目录。
 2. 双击 **`AlpineSnowboard.exe`**（单文件，内嵌 PCK，无需安装、无需联网、无需账号）。  
    也可双击项目根目录的 [`启动 Alpine Snowboard.bat`](启动%20Alpine%20Snowboard.bat)。
 3. 进入游戏后直接位于峰顶 2 805 m 的 6 号雪道「蛇形回旋」起点。
@@ -331,3 +331,10 @@
 ## 七、致谢与设计说明
 
 晶峰雪场参考了瑞士、奥地利、法国与德国阿尔卑斯滑雪场的空间组织方式：峰顶站与全景餐厅、山腰中转枢纽与林间木屋、山脚服务中心与村庄、以蓝/红/黑区分的雪道体系、开放式吊椅与塔架钢索，以及从高山裸岩到亚高山针叶林的海拔植被变化。没有真实的比赛、任务或社交压力——只有雪、山、速度和一条你想再滑一遍的线路。
+
+---
+
+## 八、许可说明
+
+- 本仓库/本项目目前**未附项目级开源许可证**（默认保留所有权利）。如需以 MIT、Apache-2.0 等方式开源，请添加对应 `LICENSE` 文件；在此之前，请在再利用代码与自制资源前联系作者。
+- 第三方字体（Noto Sans SC、Barlow Condensed）遵循 SIL Open Font License 1.1；Godot Engine 遵循 MIT License。详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
